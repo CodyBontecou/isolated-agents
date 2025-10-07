@@ -61,4 +61,7 @@ spec:
     podSelector: { matchLabels: { app: claude-mvp } }
     policyTypes: ['Egress']
     egress:
-        - ports: [{ protocol: TCP, port: 443 }]
+        - ports:
+            - { protocol: TCP, port: 443 }
+            - { protocol: UDP, port: 53 }
+            - { protocol: TCP, port: 53 }
